@@ -6,7 +6,7 @@ This repository adapts a biologically-informed recurrent spiking neural network 
 
 -   **Author:** Daniel Carrillos Seguí
 -   **Supervisors:** Alessio Quaresima and Brice Bathellier
--   **Institution:** Institut Pasteur -- Institut de l'Audition
+-   **Institution:** Institut Pasteur - Institut de l'Audition
 
 
 ## Overview
@@ -37,7 +37,7 @@ The dataset is provided in NWB files. The report describes 6 ALM sessions and 5 
 
 ### Excitatory and inhibitory populations
 
-Neurons are classified using a peak-to-valley waveform-width threshold of **0.275 ms**, following the criterion used in the original pipeline.
+Neurons are classified using a peak-to-valley waveform-width threshold of 0.275 ms, following the criterion used in the original pipeline.
 
 The reported excitatory/inhibitory proportions are:
 | Area/session | Neurons | Excitatory | Inhibitory |
@@ -69,8 +69,7 @@ At each simulation step, neurons receive recurrent input from the network and ex
 
 The membrane potential of neuron (j) at time step (t) is described by:
 
-$ v_j^t = \alpha{_j} v_j^{t-1} + (1-\alpha{_j})u_j^t -
-v_{thr,j}z_j^{t-1} + \xi{_j}^t $
+$v_j^t = \alpha{_j} v_j^{t-1} + (1-\alpha{_j})u_j^t - v_{thr,j}z_j^{t-1} + \xi{_j}^t$
 
 where:
 
